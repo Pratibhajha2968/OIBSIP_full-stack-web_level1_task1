@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PixelNest</title>
+  <link rel="stylesheet" href="STYLE1.css">
+  <style>
+    .shot { scroll-margin-top: 100px; }
+    .shot > a { display: block; color: inherit; text-decoration: none; }
+    .more { display: none; }
+    .shot:target .more { display: block; }
+
+    /* When a card is clicked, show only that card */
+    main:has(.shot:target) > section:not(#work),
+    main:has(.shot:target) #work > h2,
+    main:has(.shot:target) .shot:not(:target) { display: none; }
+    main:has(.shot:target) .grid { display: block; max-width: 640px; margin: 0 auto; }
+  </style>
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="logo">PixelNest</a>
+    <nav>
+      <a href="#work">Explore</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <h1>Discover creative<br>design ideas</h1>
+      <p>A home for designers to share their work and find inspiration.</p>
+      <a href="#work" class="btn">Explore designs</a>
+    </section>
+
+    <section class="section" id="work">
+      <h2>Popular designs</h2>
+      <div class="grid">
+
+        <article class="shot" id="banking">
+          <a href="#banking">
+            <div class="art a"><div class="phone"></div></div>
+            <h3>Banking app</h3>
+            <p>by Asha</p>
+          </a>
+          <div class="more">
+            <p>A simple app for checking balances and sending money. The home screen shows your balance first, with recent transactions underneath.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+        <article class="shot" id="coffee">
+          <a href="#coffee">
+            <div class="art b"><div class="cup"></div></div>
+            <h3>Coffee brand</h3>
+            <p>by Ravi</p>
+          </a>
+          <div class="more">
+            <p>A warm identity for a neighbourhood coffee shop, covering the logo, cups and packaging in earthy colours.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+        <article class="shot" id="travel">
+          <a href="#travel">
+            <div class="art c"><div class="sun"></div></div>
+            <h3>Travel website</h3>
+            <p>by Neha</p>
+          </a>
+          <div class="more">
+            <p>A bright website where visitors can browse destinations, compare trip ideas and save favourites.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+        <article class="shot" id="music">
+          <a href="#music">
+            <div class="art d"><div class="disc"></div></div>
+            <h3>Music player</h3>
+            <p>by Kabir</p>
+          </a>
+          <div class="more">
+            <p>A clean player with album art at centre stage, easy playback controls and playlists one tap away.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+        <article class="shot" id="fitness">
+          <a href="#fitness">
+            <div class="art e"><div class="bars"></div></div>
+            <h3>Fitness tracker</h3>
+            <p>by Isha</p>
+          </a>
+          <div class="more">
+            <p>A dashboard that shows steps, workouts and weekly progress as simple bars.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+        <article class="shot" id="food">
+          <a href="#food">
+            <div class="art f"><div class="bowl"></div></div>
+            <h3>Food delivery</h3>
+            <p>by Arjun</p>
+          </a>
+          <div class="more">
+            <p>An easy way to pick a restaurant, order a meal and track it to your door.</p>
+            <a href="#work" class="btn">Back to designs</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About PixelNest</h2>
+      <p>PixelNest is a demo gallery. The designers and projects shown are placeholders.</p>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>hello@pixelnest.example</p>
+    <p><a href="#">Instagram</a> &middot; <a href="#">LinkedIn</a> &middot; <a href="#">Twitter</a></p>
+  </footer>
+
+</body>
+</html>
